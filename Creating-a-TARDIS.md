@@ -31,6 +31,9 @@ The TARDIS root grows in five stages with the fifth being a fully matured TARDIS
 ![image](https://user-images.githubusercontent.com/34910888/209615130-fb40134a-e4e0-46e0-a870-9db89c3b948a.png)
 
 Inside the TARDIS you will find the TARDIS root cave, a small cave-like area which the TARDIS has grown for you to occupy. You now have your own personal dimension and can now begin to terraform. In this state, the TARDIS has no machinery, means of configuration or flight. This space can act as a temporary personal base but is not intended to be a final solution.
+
+> **Please note that currently the initial generation of your TARDIS will delay your game for about 10 seconds. We are looking into this issue and will have a potential fix for this soon.**
+
 <br/><br/>
 ![image](https://user-images.githubusercontent.com/34910888/209615767-2f630a62-3b85-4abb-9692-99167ef7da6f.png)
 
