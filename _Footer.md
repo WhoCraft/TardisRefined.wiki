@@ -1,0 +1,1 @@
+> The TARDIS Refined wiki is constantly changing and improving. If you feel something could be better explained, or have some notes, please feel free to contact us via our discord.
