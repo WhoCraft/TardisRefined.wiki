@@ -1,7 +1,7 @@
 # Creating Console Patterns
-In order to create console patterns, you will need to use datapacks. Datapacks allow you to add custom content to Minecraft, including custom console patterns.
+In order to create console patterns, you will need to use Data pack. Data packs allow you to add custom content to Minecraft, including custom console patterns.
 
-## Step 1: Create a Patterns Folder within your datapack
+## Step 1: Create a Patterns Folder within your Data Packs
 Inside your namespace folder, create a new folder called ``patterns/console``. This folder will contain the JSON files that define your console patterns.
 
 ## Step 4: Create a JSON File
@@ -38,3 +38,7 @@ The name uses Minecrafts Tellraw json format for this field, but you must escape
 * myst
 * nuka
 * initiative
+
+### I have made a Datapack, but how does the mod see my textures?
+In order to add your texture, you will need to create a Resource Pack that adds your Resource Pack entries
+
