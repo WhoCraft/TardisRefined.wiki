@@ -28,6 +28,9 @@ A redstone-based block which will output a redstone signal strength equal to the
 ~ Replaced the dimension stone with Growth Stone which can be mined with the new Growth Drill
 ~ Added Hardened Growth Stone which acts as bedrock for the TARDIS dimension
 
+# Patterns!
++ Customize your TARDIS for consoles and shells to add new textures!
+
 ## Commands
 
 \+ Added `/tardis_refined interior <DIMENSION_ID>` to teleport the player inside a TARDIS
