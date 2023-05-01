@@ -4,7 +4,7 @@ This wiki serves to give you a basic guide on the core mechanics and principals 
 
 > [1. Creating a TARDIS](https://github.com/CommandrMoose/TardisRefined/wiki/1.-Creating-a-TARDIS)<br/>
 > [2. Owning a TARDIS](https://github.com/CommandrMoose/TardisRefined/wiki/2.-owning-a-TARDIS)<br/>
-> [3. Patterns, Designs and Customs](https://github.com/CommandrMoose/TardisRefined-Wiki-PrePod/wiki/3.-Patterns,-Designs-and-Customs)<br/>
+> [3. Datapack Customs Patterns & Desktops](https://github.com/CommandrMoose/TardisRefined-Wiki-PrePod/wiki/3.-Datapack-Customs---Patterns-&-Desktops)<br/>
 > [4. Devices and inators](https://github.com/CommandrMoose/TardisRefined-Wiki-PrePod/wiki/4.-Devices-and--inators)<br/>
 > [5. Flying with Flight Events](https://github.com/CommandrMoose/TardisRefined-Wiki-PrePod/wiki/5.-Flying-with-Flight-Events)
 
