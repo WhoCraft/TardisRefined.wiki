@@ -1,5 +1,7 @@
 # Version 1.0
 
+## Immersive Portals Support!
+You can now use Immersive Portals alongside TARDIS Refined to create a Bigger on the Inside effect!
 
 ## Devices
 
